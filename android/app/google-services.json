@@ -1,0 +1,119 @@
+{
+  "project_info": {
+    "project_number": "173371816924",
+    "firebase_url": "https://tripsfurry-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tripsfurry",
+    "storage_bucket": "tripsfurry.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173371816924:android:8480679191da72b62b6d19",
+        "android_client_info": {
+          "package_name": "com.example.furry_cab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "173371816924-14d496p229h9qnpinhklri2ag5o9uuuu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHo_X683qoOWylJvDZXw9YzEsJk4OIsIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "173371816924-14d496p229h9qnpinhklri2ag5o9uuuu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "173371816924-2ovcen28hho3lo18pa6no7rrpc63sbt5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.furry"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173371816924:android:44034f2e2932e05a2b6d19",
+        "android_client_info": {
+          "package_name": "com.example.furry_trips_test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "173371816924-14d496p229h9qnpinhklri2ag5o9uuuu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHo_X683qoOWylJvDZXw9YzEsJk4OIsIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "173371816924-14d496p229h9qnpinhklri2ag5o9uuuu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "173371816924-2ovcen28hho3lo18pa6no7rrpc63sbt5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.furry"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173371816924:android:6835242caf96cb2c2b6d19",
+        "android_client_info": {
+          "package_name": "com.example.tripss"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "173371816924-14d496p229h9qnpinhklri2ag5o9uuuu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHo_X683qoOWylJvDZXw9YzEsJk4OIsIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "173371816924-14d496p229h9qnpinhklri2ag5o9uuuu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "173371816924-2ovcen28hho3lo18pa6no7rrpc63sbt5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.furry"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
